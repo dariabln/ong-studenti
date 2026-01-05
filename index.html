@@ -1,0 +1,390 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Bilaniuc Daria-Oana">
+    <meta name="keywords" content="studenți,organizație,comunitate">
+    <meta name="description"
+        content="Organizața noastră susține dezvoltarea tinerilor prin programe educaționale, voluntariat și evenimente culturale dedicate comunității studențești.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;500&display=swap" rel="stylesheet">
+    <title>Studenți pentru Comunitate</title>
+
+    <style>
+        p {
+            margin: 0px;
+        }
+
+        .footer {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .footer-container {
+            display: flex;
+            max-width: 200px;
+            justify-content: center;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .social-buttons {
+            width: 100%;
+            margin-bottom: 8px;
+        }
+
+        .social-buttons-col {
+            display: flex;
+            justify-content: center;
+        }
+
+        .background-primary {
+            background-color: #cbfefb;
+        }
+
+        .center-cards {
+            display: flex;
+            justify-content: center;
+        }
+
+        .margin-cards {
+            margin-bottom: 30px;
+        }
+
+        .margin-section {
+            padding-bottom: 48px;
+            padding-top: 48px;
+        }
+
+        .margin-0 {
+            margin: 0;
+        }
+
+        .background-highliht {
+            background-color: #e8f3f1;
+        }
+
+        .background-secondary {
+            background-color: #e4fffd;
+        }
+
+        .no-border {
+            border: none;
+        }
+
+        .shadow {
+            box-shadow: 0px 0px 38px -3px rgba(0, 0, 0, 0.54);
+            -webkit-box-shadow: 0px 0px 38px -3px rgba(0, 0, 0, 0.54);
+            -moz-box-shadow: 0px 0px 38px -3px rgba(0, 0, 0, 0.54);
+        }
+
+        .prompt-medium {
+            font-family: "Prompt", sans-serif;
+            font-weight: 500;
+            font-style: normal;
+        }
+
+        .prompt-light {
+            font-family: "Prompt", sans-serif;
+            font-weight: 300;
+            font-style: normal;
+        }
+
+
+        .no-flex-grow {
+            flex-grow: unset;
+        }
+
+
+        @media (width <= 420px) {
+            .media-small-text {
+                font-size: 12pt;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg background-primary">
+        <div class="container-fluid">
+            <h1 class="margin-0 prompt-medium">
+                <a class="navbar-brand media-small-text" href="index.html">
+                    <img src="./assets/logo.png" alt="logo">
+                    Studenți pentru comunitate
+                </a>
+            </h1>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+                aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse no-flex-grow" id="navbarNavAltMarkup">
+                <div class="navbar-nav">
+                    <a class="nav-link active prompt-light" aria-current="page" href="#despre">Despre noi</a>
+                    <a class="nav-link prompt-light" href="#echipa">Echipa</a>
+                    <a class="nav-link prompt-light" href="#proiect">Proiecte</a>
+
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div id="carouselAsociatie" class="carousel slide carousel-fade" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active" data-bs-interval="3000">
+                <img src="./assets/slide-1.jpg" class="d-block w-100" alt="tablă de planificare">
+            </div>
+            <div class="carousel-item" data-bs-interval="3000">
+                <img src="./assets/slide-2.jpg" class="d-block w-100" alt="studenți lucrând la un laptop">
+            </div>
+            <div class="carousel-item" data-bs-interval="3000">
+                <img src="./assets/slide-3.jpg" class="d-block w-100" alt="materiale de planificare">
+            </div>
+            <div class="carousel-item" data-bs-interval="3000">
+                <img src="./assets/slide-4.jpg" class="d-block w-100" alt="studenți formând o stea din degete">
+            </div>
+            <div class="carousel-item" data-bs-interval="3000">
+                <img src="./assets/slide-5.jpg" class="d-block w-100" alt="studenții bătând pumnii">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselAsociatie" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselAsociatie" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <div class="container margin-section">
+        <h2 id="despre" class="text-center mb-3 prompt-medium ">Despre noi</h2>
+        <div class="col">
+            <div class="d-flex justify-content-center margin-cards">
+                <div class="col-12 col-md-8">
+                    <p class="text-center">
+                        Studenți pentru Comunitate este o organizație independentă dedicată sprijinirii comunității
+                        studențești prin proiecte educaționale, culturale și civice. Credem în puterea colaborării și în
+                        rolul activ pe care tinerii îl pot avea în transformarea mediului universitar și a orașului în
+                        care
+                        trăiesc. Prin programe de mentorat, evenimente accesibile și inițiative de voluntariat, ASC
+                        creează
+                        spații în care studenții pot învăța, se pot exprima liber și pot contribui la binele comun.
+                        Misiunea
+                        noastră este să formăm o comunitate unită, informată și implicată, în care fiecare student să se
+                        simtă valorizat și încurajat să își dezvolte potențialul.
+                    </p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-12 col-md-6">
+                    <img src="./assets/despre-1.jpg" alt="un grup de oameni pe un deal" class="rounded w-100">
+                </div>
+                <div class="col-12 col-md-6">
+                    <img src="./assets/despre-2.jpg" alt="un grup de studenți discutând" class="rounded w-100">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="background-secondary">
+        <div class="container margin-section">
+            <h2 id="echipa" class="text-center mb-4 prompt-medium">Echipa</h2>
+            <div class="d-flex justify-content-center margin-cards">
+                <div class="col-12 col-md-8">
+                    <p class="text-center"> Echipa organizției noastre este formată din tineri motivați, creativi și
+                        dedicați, care cred în puterea comunității și în impactul pe
+                        care îl poate avea implicarea fiecăruia. Fiecare membru aduce cu sine experiențe, perspective și
+                        abilități
+                        diferite, iar împreună reușim să transformăm ideile în proiecte reale pentru studenți. Ne ghidăm
+                        după
+                        colaborare, responsabilitate și dorința de a crea un mediu universitar mai deschis și mai
+                        dinamic.
+                        În
+                        spatele fiecărui eveniment, atelier sau campanie se află o echipă unită, care lucrează cu
+                        entuziasm
+                        pentru a
+                        oferi oportunități relevante și accesibile tuturor.</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col center-cards">
+                    <div class="card mb-2 no-border shadow" style="width: 18rem;">
+                        <img src="./assets/echipa-1.jpg" class="card-img-top" alt="o fată citind o carte">
+                        <div class="card-body background-highliht">
+                            <h5 class="card-title prompt-medium">Andreea Mureșan <span
+                                    class="badge text-bg-success">Lider</span></h5>
+                            <h6 class="card-subtitle mb-2 text-body-secondary">Coordonator Programe</h6>
+                            <p class="card-text">Andreea este responsabilă de planificarea și implementarea proiectelor
+                                educaționale. Are experiență în management de evenimente și pasiune pentru dezvoltarea
+                                comunității.</p>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col center-cards">
+                    <div class="card mb-2 no-border shadow" style="width: 18rem;">
+                        <img src="./assets/echipa-2.jpg" class="card-img-top"
+                            alt="un băiat citind o carte într-o bibliotecă">
+                        <div class="card-body background-highliht">
+                            <h5 class="card-title prompt-medium">Radu Iancu</h5>
+                            <h6 class="card-subtitle mb-2 text-body-secondary">Logistică și Voluntari</h6>
+                            <p class="card-text">Radu coordonează echipele de voluntari și partea logistică a
+                                evenimentelor.
+                                Este organizat, calm și orientat spre soluții, asigurându-se că fiecare proiect se
+                                desfășoară fără probleme.</p>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col mb-2 center-cards">
+                    <div class="card no-border shadow" style="width: 18rem;">
+                        <img src="./assets/echipa-3.jpg" class="card-img-top" alt="o fată uitându-se la un laptop">
+                        <div class="card-body background-highliht">
+                            <h5 class="card-title prompt-medium">Ioana Petric</h5>
+                            <h6 class="card-subtitle mb-2 text-body-secondary">Comunicare și Relații Publice</h6>
+                            <p class="card-text">Ioana se ocupă de promovarea activităților ONG-ului, gestionarea
+                                rețelelor
+                                sociale și relația cu partenerii. Este creativă, atentă la detalii și mereu în căutare
+                                de
+                                idei noi pentru a implica studenții.</p>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="container margin-section">
+        <h2 id="proiect" class="text-center mb-4 prompt-medium">Proiecte</h2>
+        <div class="row">
+            <div class="col-12 col-md-9">
+                <h4 class="prompt-medium">1. Campus Verde</h4>
+                <p>
+                    Un proiect dedicat protejării mediului în campusul universitar, prin acțiuni regulate de
+                    ecologizare și educație pentru sustenabilitate.
+                </p>
+                <p>
+                    <strong>Activități incluse:</strong>
+                </p>
+                <ul>
+                    <li>
+                        plantări de arbori în zonele verzi ale campusului
+                    </li>
+                    <li>
+                        colectare selectivă și campanii de reciclare
+                    </li>
+                    <li>
+                        ateliere despre reducerea consumului de plastic
+                    </li>
+                </ul>
+            </div>
+            <div class="col-12 col-md-3">
+                <img src="./assets/proiect-1.jpg" class="rounded w-100"
+                    alt="un grup de studenți formând o stea pe un câmp">
+            </div>
+
+        </div>
+        <hr>
+        <div class="row">
+            <div class="col-12 col-md-9">
+                <h4 class="prompt-medium">2. Educație pentru Toți</h4>
+                <p>
+                    Programul oferă resurse gratuite și sprijin academic studenților care au nevoie de orientare sau
+                    materiale suplimentare.
+
+                </p>
+                <p>
+                    <strong>Include:</strong>
+                </p>
+                <ul>
+                    <li>
+                        sesiuni de mentorat și învățare în grup
+                    </li>
+                    <li>
+                        bibliotecă digitală cu resurse gratuite
+                    </li>
+                    <li>
+                        workshopuri de organizare și învățare eficientă
+                    </li>
+                </ul>
+            </div>
+            <div class="col-12 col-md-3">
+                <img src="./assets/proiect-2.jpg" class="rounded w-100" alt="un grup de studenți planificând">
+            </div>
+        </div>
+        <hr>
+        <div class="row">
+            <div class="col-12 col-md-9">
+                <h4 class="prompt-medium">3. Cultura în Mișcare</h4>
+                <p>
+                    Un proiect cultural care aduce împreună studenți pasionați de artă, film, muzică și literatură, prin
+                    evenimente accesibile tuturor.
+                </p>
+                <p>
+                    <strong>Evenimente organizate:</strong>
+                </p>
+                <ul>
+                    <li>
+                        seri de film și discuții tematice
+                    </li>
+                    <li>
+                        expoziții foto realizate de studenț
+                    </li>
+                    <li>
+                        mini-festivaluri cu muzică și performance-uri
+                    </li>
+                </ul>
+            </div>
+
+            <div class="col-12 col-md-3">
+                <img src="./assets/proiect-3.jpg" class="rounded w-100" alt="un grup de studenți care studează">
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="footer background-primary">
+        <div class="container footer-container">
+            <div class="row social-buttons">
+                <div class="col p-0 social-buttons-col">
+                    <a href="https://www.instagram.com/instagram/" target="_blank">
+                        <img src="./assets/footer-1.png" alt="logo instagram">
+                    </a>
+                </div>
+                <div class="col p-0 social-buttons-col">
+                    <a href="https://www.tiktok.com" target="_blank">
+                        <img src="./assets/footer-2.png" alt="logo tiktok">
+                    </a>
+                </div>
+                <div class="col p-0 social-buttons-col">
+                    <a href="https://www.linkedin.com" target="_blank">
+                        <img src="./assets/footer-3.png" alt="logo linkedin">
+                    </a>
+                </div>
+            </div>
+            <div>
+                <p class="prompt-light">
+                    © Daria Bilaniuc 2025
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
